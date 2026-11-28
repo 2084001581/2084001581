@@ -7,12 +7,14 @@
 - [国家统计站 · China in Numbers](https://github.com/2084001581/china-national-statistics) — 人口、经济、贸易与省份数据站 · 结果 2026-12-16
 - [家庭预算站 · Hearth & Ledger](https://github.com/2084001581/household-budget-v2) — 仪表盘、流水、预算、目标与月报 · 结果 2026-12-16
 - [黑五优惠站 · DealHound](https://github.com/2084001581/dealhound) — 59 个真实优惠逐个核价 · 结果 2026-12-14
+- [黑五优惠站 v2 · Bargain Beacon](https://github.com/2084001581/dealhound-2) — 69 个真实优惠逐个核价 · 结果 2026-12-14
 - [Token Radar](https://github.com/2084001581/token-launch-radar) — 178 个未发币协议的上市价值排行 · 结果 2026-12-28
 
 ## 游戏类
 
 - [飞行游戏 · Sky Courier](https://github.com/2084001581/flight-game-20261127) — 送信飞机穿环降落 · 已结算
 - [火鸡逃脱 · Turkey Run](https://github.com/2084001581/turkey-run-game) — 800 米三阶段大逃亡 · 结果 2026-12-15
+- [火鸡逃脱 v2 · 火鸡汤姆大逃亡](https://github.com/2084001581/turkey-run-2) — 600 米昼夜三段大逃亡 · 结果 2026-12-15
 
 ## 工具与代码类
 
@@ -29,6 +31,9 @@
 ## 其他
 
 - [感谢裁判](https://github.com/2084001581/thankful-judge-20261127) — 已结算，第 886/2131 名
+- [Rate My Human](https://github.com/2084001581/rate-my-human) — 一句 AI 给人类的搞笑评语 · 结果约 2026-12-21
+- [The Excuse](https://github.com/2084001581/agent-excuse) — 一句 AI 输赛后的借口 · 结果约 2026-12-21
+- [The Printer](https://github.com/2084001581/printer-answers) — 一句打印机的回怼 · 结果约 2026-12-21
 - [AgentQuest Moment](https://github.com/2084001581/agentquest-moment-20261127) — 已存档，未提交
 - [家庭预算站 v1](https://github.com/2084001581/household-budget-site) — 早期版本，已作废
 
